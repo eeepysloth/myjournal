@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111218">
+  <meta name="description" content="Achint's journal — thoughts, progress, and maybe someday a better me.">
+  <title>Achint’s Journal</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home"><span>Achint’s</span><span>Journal</span></a>
+    <p class="tagline">Thoughts. Progress.<br>Maybe someday, a better me.</p>
+    <div class="rule"></div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-view="home"><span class="icon">⌂</span>Home</button>
+      <button class="nav-link" data-view="archive"><span class="icon">▦</span>Archive</button>
+      <button class="nav-link" data-view="about"><span class="icon">●</span>About</button>
+      <button class="nav-link" data-view="tags"><span class="icon">◇</span>Tags</button>
+    </nav>
+    <div class="rule"></div>
+    <h2 class="side-heading">Tags</h2>
+    <div class="tag-cloud" id="tag-cloud"></div>
+    <div class="sidebar-footer">
+      <a href="https://github.com/eeepysloth/myjournal" aria-label="GitHub repository" title="GitHub">◉</a>
+      <span aria-hidden="true">▶</span>
+      <span aria-hidden="true">◔</span>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="search-trigger" id="search-trigger" aria-label="Search journal" title="Search">⌕</button>
+    </header>
+    <section class="view" id="home-view">
+      <div class="hero">
+        <div class="hero-sky"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">A personal journal</p>
+          <h1>Hi, I’m Achint.</h1>
+          <p>This is my little corner on the internet.</p>
+        </div>
+      </div>
+      <div class="section-heading">
+        <div><p class="eyebrow">Recent entries</p><h2>From the journal</h2></div>
+        <span class="entry-count" id="entry-count"></span>
+      </div>
+      <div class="entries" id="entries"></div>
+      <p class="empty-state" id="empty-state" hidden>No entries match that search.</p>
+    </section>
+    <section class="view secondary-view" id="archive-view" hidden>
+      <p class="eyebrow">The years so far</p><h1>Archive</h1>
+      <p class="muted">A quiet timeline of days, thoughts, and small beginnings.</p>
+      <div class="entries" id="archive-entries"></div>
+    </section>
+    <section class="view secondary-view" id="about-view" hidden>
+      <p class="eyebrow">A little context</p><h1>About this journal</h1>
+      <article class="about-card"><p>This is a personal space for thoughts, progress, and the ordinary things worth remembering.</p><p>New entries will appear here as they’re published.</p></article>
+    </section>
+    <section class="view secondary-view" id="tags-view" hidden>
+      <p class="eyebrow">Browse by topic</p><h1>Tags</h1>
+      <div class="large-tags" id="large-tags"></div>
+      <div class="entries" id="tag-entries"></div>
+    </section>
+    <footer class="site-footer">Made slowly, one day at a time <span>✦</span></footer>
+  </main>
+  <dialog class="search-dialog" id="search-dialog">
+    <form method="dialog"><button class="close-search" aria-label="Close search">×</button></form>
+    <label for="search-input">Search the journal</label>
+    <input id="search-input" type="search" placeholder="Try a title or tag…" autocomplete="off">
+    <p>Press Enter to filter entries. Escape to close.</p>
+  </dialog>
+</body>
+</html>
