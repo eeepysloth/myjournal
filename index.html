@@ -7,7 +7,7 @@
   <meta name="description" content="Achint's journal — thoughts, progress, and maybe someday a better me.">
   <title>Achint’s Journal</title>
   <link rel="stylesheet" href="styles.css?v=2256538">
-  <script src="app.js?v=1ef4dbf" defer></script>
+  <script src="app.js?v=4548735" defer></script>
 </head>
 <body>
   <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -35,20 +35,34 @@
       <button class="search-trigger" id="search-trigger" aria-label="Search journal" title="Search">⌕</button>
     </header>
     <section class="view" id="home-view">
-      <div class="hero">
-        <div class="hero-sky"></div>
-        <div class="hero-copy">
+      <div class="calendar-heading">
+        <div>
           <p class="eyebrow">A personal journal</p>
-          <h1>Hi, I’m Achint.</h1>
-          <p>This is my little corner on the internet.</p>
+          <h1>Journal</h1>
+        </div>
+        <div class="month-controls" aria-label="Choose month">
+          <button class="month-step" id="month-prev" aria-label="Previous month">‹</button>
+          <label class="month-choice">
+            <span id="month-label"></span>
+            <input type="month" id="month-picker" aria-label="Choose month">
+          </label>
+          <button class="month-step" id="month-next" aria-label="Next month">›</button>
         </div>
       </div>
-      <div class="section-heading">
-        <div><p class="eyebrow">Recent entries</p><h2>From the journal</h2></div>
-        <span class="entry-count" id="entry-count"></span>
+      <div class="calendar-layout">
+        <nav class="day-list" id="day-list" aria-label="Days in selected month"></nav>
+        <section class="day-panel" aria-live="polite">
+          <header class="day-panel-heading">
+            <div>
+              <p class="eyebrow">Selected day</p>
+              <h2 id="selected-date"></h2>
+            </div>
+            <span id="selected-date-count" class="entry-count"></span>
+          </header>
+          <div id="day-entries"></div>
+          <p class="day-empty" id="day-empty" hidden>No entry for this day yet.</p>
+        </section>
       </div>
-      <div class="entries" id="entries"></div>
-      <p class="empty-state" id="empty-state" hidden>No entries match that search.</p>
     </section>
     <section class="view secondary-view" id="archive-view" hidden>
       <p class="eyebrow">The years so far</p><h1>Archive</h1>
