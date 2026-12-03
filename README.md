@@ -1,21 +1,28 @@
 # My Journal
 
-A small, responsive journal site inspired by the supplied dark dashboard screenshot.
+Live site: https://eeepysloth.github.io/myjournal/
 
-## Preview
+A responsive journal website inspired by the dark dashboard reference.
 
-Once GitHub Pages is enabled for this repository, the site will be available at:
+## Write in Obsidian
 
-`https://eeepysloth.github.io/myjournal/`
+The Obsidian vault is the root of this repository. Daily notes are set to go in `Entries/` using `Templates/Daily Note.md`. Obsidian Git commits and syncs changes every five minutes.
 
-In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+The website loads Markdown files from `Entries/` directly from GitHub. It skips `Entries/README.md`. Each note should have frontmatter like:
 
-## Entries
+```yaml
+---
+date: 2026-12-03
+tags:
+  - journal
+  - life
+---
+# Starting Again
+A short preview appears on the home page.
+```
 
-The home page currently uses sample entries from `entries.json`. Replace them with entries you intend to publish. This repository is public, so every committed file and note in it can be read by anyone, even when the site does not link to it.
+## Public journal
 
-For private journaling, keep the private vault in a separate private repository. Only copy entries you explicitly want public into this site's `entries.json`.
+This GitHub repository is public. Every committed file and note in it can be read by anyone, even if the website does not link to it. This vault is intended for notes you want public.
 
-## Obsidian
-
-Do not point Obsidian Git at this public repository for a private vault: that would publish every committed vault file. A safe automatic publishing setup needs a private vault repo and a separate public site repo, with a publish step that copies only approved notes.
+The `.gitignore` keeps local Obsidian settings and workspace state out of GitHub.
