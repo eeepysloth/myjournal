@@ -119,3 +119,24 @@ body{background-color:var(--bg);background-image:linear-gradient(90deg,transpare
 #home-view.reading-view+.site-footer{display:none}
 @media(max-width:900px){#home-view.reading-view{left:250px}}
 @media(max-width:680px){#home-view.reading-view{left:0}.reading-view .calendar-layout{grid-template-columns:58px minmax(0,1fr)}.reading-view .day-list{padding-right:4px;padding-left:4px}.reading-view .day-list:before{font-size:9px;padding-right:0;padding-left:0}.reading-view .day-panel{padding:62px 20px 28px}.reading-view .day-entry-header h3{font-size:27px}.reading-view .day-entry .entry-content{margin-top:48px;font-size:16px}.reading-back{top:10px;right:10px;padding:6px 9px}}
+
+
+/* Use the same journal shell on every date, including dates with no note. */
+.reading-view .calendar-heading{position:fixed;inset:0 0 auto 364px;z-index:6;display:flex;justify-content:flex-end;align-items:center;height:52px;margin:0;padding:5px 16px;pointer-events:none}
+.reading-view .calendar-heading>div:first-child{display:none}
+.reading-view .month-controls{pointer-events:auto;gap:7px}
+.reading-view .month-step{width:33px;height:33px;background:#e8e5ee;border-color:#b8b1c4;color:#514661;font-size:25px}
+.reading-view .month-step:hover{background:#d64c79;color:#fff;border-color:#b93865}
+.reading-view .month-choice{min-width:160px;padding:7px 32px 7px 12px;background:#e8e5ee;border-color:#b8b1c4;color:#393247;font-size:13px}
+.reading-view .day-list{background-color:#dedbe7;background-image:linear-gradient(90deg,transparent 27px,rgba(81,72,102,.07) 28px,transparent 29px),linear-gradient(0deg,transparent 27px,rgba(81,72,102,.07) 28px,transparent 29px),linear-gradient(45deg,transparent 49.6%,rgba(81,72,102,.05) 50%,transparent 50.4%);border-right-color:#aaa4b8}
+.reading-view .day-list:before{background:#dedbe7;color:#c83e70;border-bottom:1px solid #aaa4b8}
+.reading-view .day-button{color:#514a65}
+.reading-view .day-button:hover{background:#e9e6ef;border-color:#c5becf}
+.reading-view .day-button.selected{background:linear-gradient(100deg,#e9648c,#c93e70);color:#fff;box-shadow:2px 2px 0 #6e5b79}
+.reading-view .day-dot{background:#c83e70}
+.reading-view .day-button.selected .day-dot{background:#fff}
+.reading-view .day-panel{position:relative}
+.reading-view .day-empty{display:block;position:absolute;top:50%;left:20px;right:20px;transform:translateY(-50%);margin:0;padding:18px;border:0;background:transparent;color:#777087;text-align:center;font-size:18px}
+.reading-view .day-empty[hidden]{display:none}
+@media(max-width:900px){.reading-view .calendar-heading{left:320px}}
+@media(max-width:680px){.reading-view .calendar-heading{left:58px;padding:5px 8px}.reading-view .month-choice{min-width:138px}.reading-view .month-step{width:30px;height:30px}.reading-view .day-list{background-color:#dedbe7;background-size:36px 80px,36px 80px,36px 80px}.reading-view .day-empty{font-size:15px}}
