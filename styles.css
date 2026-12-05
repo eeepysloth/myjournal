@@ -93,3 +93,29 @@ body{background-color:var(--bg);background-image:linear-gradient(90deg,transpare
 .full-entry-reader .entry-content p{max-width:100%;margin:0 0 1.25em}
 .full-entry-reader .entry-content h1,.full-entry-reader .entry-content h2,.full-entry-reader .entry-content h3{margin-top:1.4em}
 @media(max-width:680px){.full-entry-dialog{padding:18px 16px}.full-entry-reader{min-height:calc(100dvh - 36px);padding:62px 4px 24px}.full-entry-reader h1{font-size:34px}.full-entry-reader .entry-content{font-size:17px;line-height:1.75}.full-entry-close{padding:8px 11px}}
+
+
+/* Focused entry layout: navigation, the date rail, and the note share the screen. */
+#home-view.reading-view{position:fixed;inset:0 0 0 294px;z-index:4;width:auto;max-width:none;margin:0;overflow:hidden;background:#fff}
+.reading-view .calendar-heading{display:none}
+.reading-view .calendar-layout{position:absolute;inset:0;grid-template-columns:70px minmax(0,1fr);gap:0;align-items:stretch}
+.reading-view .day-list{position:relative;height:100vh;max-height:none;min-height:0;gap:5px;padding:16px 6px;overflow-y:auto;border:0;border-right:3px solid #17141f;background-color:#85819f;background-image:linear-gradient(90deg,transparent 27px,rgba(238,232,250,.13) 28px,transparent 29px),linear-gradient(0deg,transparent 27px,rgba(238,232,250,.13) 28px,transparent 29px),linear-gradient(45deg,transparent 49.6%,rgba(238,232,250,.09) 50%,transparent 50.4%);background-size:36px 80px,36px 80px,36px 80px}
+.reading-view .day-list:before{content:"DATES";position:sticky;top:0;z-index:2;display:block;flex:0 0 auto;margin:-16px -6px 6px;padding:6px 2px;text-align:center;background:#100e14;color:#ff474e;font-size:11px;line-height:1.2;font-weight:700;letter-spacing:.4px}
+.reading-view .day-button{flex:0 0 auto;min-height:42px;grid-template-columns:1fr;grid-template-rows:auto;justify-items:center;padding:6px 1px;border-radius:3px;color:#272238}
+.reading-view .day-number{grid-column:1;grid-row:1;font-size:14px}
+.reading-view .day-weekday{display:none}
+.reading-view .day-dot{top:3px;right:3px;width:5px;height:5px}
+.reading-view .day-button.selected{background:#d94d7e;color:#fff;box-shadow:0 2px 0 #6e5b79}
+.reading-view .day-panel{height:100vh;min-height:0;overflow:auto;padding:44px clamp(28px,4vw,64px);border:0;border-radius:0;box-shadow:none;background:#fff;color:#17141f}
+.reading-view .day-panel-heading{display:none}
+.reading-view .day-entry{padding:0}
+.reading-view .day-entry-header h3{font:400 clamp(27px,3vw,38px)/1.2 var(--sans);color:#f0474f;margin:14px 0 0;text-transform:uppercase;letter-spacing:.3px}
+.reading-view .day-entry-header .entry-detail-tags{display:none}
+.reading-view .day-entry .entry-content{max-width:780px;margin:68px auto 0;border:0;padding:0;text-align:center;color:#171717;font-size:clamp(17px,1.35vw,21px);line-height:1.45}
+.reading-view .day-entry .entry-content p{margin:0 0 1.25em}
+.reading-view .day-empty{display:none}
+.reading-back{position:fixed;z-index:5;top:12px;right:16px;border:1px solid #c5becf;border-radius:4px;background:#eeeaf3;color:#40364f;padding:7px 11px;font-size:13px;cursor:pointer}
+.reading-back:hover{background:#d94d7e;color:#fff}
+#home-view.reading-view+.site-footer{display:none}
+@media(max-width:900px){#home-view.reading-view{left:250px}}
+@media(max-width:680px){#home-view.reading-view{left:0}.reading-view .calendar-layout{grid-template-columns:58px minmax(0,1fr)}.reading-view .day-list{padding-right:4px;padding-left:4px}.reading-view .day-list:before{font-size:9px;padding-right:0;padding-left:0}.reading-view .day-panel{padding:62px 20px 28px}.reading-view .day-entry-header h3{font-size:27px}.reading-view .day-entry .entry-content{margin-top:48px;font-size:16px}.reading-back{top:10px;right:10px;padding:6px 9px}}
