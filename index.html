@@ -62,6 +62,16 @@
           <div id="day-entries"></div>
           <p class="day-empty" id="day-empty" hidden>No entry for this day yet.</p>
         </section>
+        <aside class="todo-panel" aria-label="To-do list for selected date">
+          <header class="todo-heading">
+            <p class="eyebrow">For this day</p>
+            <h2>To-do</h2>
+            <time id="todo-date"></time>
+          </header>
+          <ul class="todo-list" id="todo-list"></ul>
+          <p class="todo-empty" id="todo-empty" hidden>No tasks for this day.<span>Add tasks in Obsidian under <code>## To-do</code>.</span></p>
+          <p class="todo-note">Edit tasks in Obsidian<br><span>This website is read-only</span></p>
+        </aside>
       </div>
     </section>
     <section class="view secondary-view" id="archive-view" hidden>
