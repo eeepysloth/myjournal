@@ -163,3 +163,6 @@ body{background-color:var(--bg);background-image:linear-gradient(90deg,transpare
 .rendered-task .todo-marker{margin-top:2px}
 @media(max-width:900px){.reading-view .calendar-layout{grid-template-columns:62px minmax(0,1fr) 232px}.reading-view .calendar-heading{right:232px}}
 @media(max-width:680px){.reading-view .calendar-layout{inset:0;grid-template-columns:56px minmax(0,1fr);grid-template-rows:70vh 30vh}.reading-view .day-list{grid-column:1;grid-row:1 / span 2;height:100vh}.reading-view .day-panel{grid-column:2;grid-row:1;height:70vh;min-height:0}.reading-view .todo-panel{grid-column:2;grid-row:2;height:30vh;padding:48px 14px 14px;border-top:1px solid #aaa4b8;border-left:0}.reading-view .todo-heading{padding-bottom:10px}.reading-view .todo-heading h2{font-size:20px}.reading-view .todo-heading time{display:none}.reading-view .todo-list{margin:4px 0;gap:0}.reading-view .todo-item{padding:7px 0;font-size:13px}.reading-view .todo-note{padding-top:8px}.reading-view .calendar-heading{right:0}}
+
+/* Keep month navigation in the entry column, clear of the task rail. */
+@media(min-width:901px){.reading-view .calendar-heading{right:296px}}
