@@ -7,7 +7,7 @@
   <meta name="description" content="Achint's journal — thoughts, progress, and maybe someday a better me.">
   <title>Achint’s Journal</title>
   <link rel="stylesheet" href="styles.css?v=364174a">
-  <script src="app.js?v=362522a" defer></script>
+  <script src="app.js?v=e6df91e" defer></script>
 </head>
 <body>
   <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -85,6 +85,15 @@
     <label for="search-input">Search the journal</label>
     <input id="search-input" type="search" placeholder="Try a title or tag…" autocomplete="off">
     <p>Press Enter to filter entries. Escape to close.</p>
+  </dialog>
+  <dialog class="full-entry-dialog" id="full-entry-dialog" aria-labelledby="full-entry-title">
+    <form method="dialog"><button class="full-entry-close" aria-label="Back to calendar">← <span>Back to calendar</span></button></form>
+    <article class="full-entry-reader">
+      <div class="entry-meta"><span class="calendar" aria-hidden="true">▦</span><time id="full-entry-date"></time></div>
+      <h1 id="full-entry-title"></h1>
+      <div class="entry-detail-tags" id="full-entry-tags"></div>
+      <div class="entry-content" id="full-entry-content"></div>
+    </article>
   </dialog>
   <dialog class="entry-dialog" id="entry-dialog" aria-labelledby="entry-title">
     <form method="dialog"><button class="close-entry" aria-label="Close entry">×</button></form>
