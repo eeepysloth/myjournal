@@ -58,6 +58,7 @@
               <h2 id="selected-date"></h2>
             </div>
             <span id="selected-date-count" class="entry-count"></span>
+            <button class="reading-back" id="reading-back" hidden>← Calendar</button>
           </header>
           <div id="day-entries"></div>
           <p class="day-empty" id="day-empty" hidden>No entry for this day yet.</p>
@@ -85,15 +86,6 @@
     <label for="search-input">Search the journal</label>
     <input id="search-input" type="search" placeholder="Try a title or tag…" autocomplete="off">
     <p>Press Enter to filter entries. Escape to close.</p>
-  </dialog>
-  <dialog class="full-entry-dialog" id="full-entry-dialog" aria-labelledby="full-entry-title">
-    <form method="dialog"><button class="full-entry-close" aria-label="Back to calendar">← <span>Back to calendar</span></button></form>
-    <article class="full-entry-reader">
-      <div class="entry-meta"><span class="calendar" aria-hidden="true">▦</span><time id="full-entry-date"></time></div>
-      <h1 id="full-entry-title"></h1>
-      <div class="entry-detail-tags" id="full-entry-tags"></div>
-      <div class="entry-content" id="full-entry-content"></div>
-    </article>
   </dialog>
   <dialog class="entry-dialog" id="entry-dialog" aria-labelledby="entry-title">
     <form method="dialog"><button class="close-entry" aria-label="Close entry">×</button></form>
