@@ -140,3 +140,26 @@ body{background-color:var(--bg);background-image:linear-gradient(90deg,transpare
 .reading-view .day-empty[hidden]{display:none}
 @media(max-width:900px){.reading-view .calendar-heading{left:320px}}
 @media(max-width:680px){.reading-view .calendar-heading{left:58px;padding:5px 8px}.reading-view .month-choice{min-width:138px}.reading-view .month-step{width:30px;height:30px}.reading-view .day-list{background-color:#dedbe7;background-size:36px 80px,36px 80px,36px 80px}.reading-view .day-empty{font-size:15px}}
+
+
+/* Right edge task rail; task state is sourced from Obsidian Markdown. */
+.reading-view .calendar-layout{grid-template-columns:70px minmax(0,1fr) 296px}
+.reading-view .todo-panel{height:100vh;min-width:0;overflow-y:auto;display:flex;flex-direction:column;padding:70px 22px 22px;border-left:1px solid #aaa4b8;background:linear-gradient(180deg,#e7e4ed,#dcd8e7);color:#302743}
+.reading-view .todo-heading{padding-bottom:18px;border-bottom:1px solid #aaa4b8}
+.reading-view .todo-heading .eyebrow{margin:0 0 5px;color:#c83e70;letter-spacing:1.4px}
+.reading-view .todo-heading h2{margin:0;color:#302743;font:700 24px/1.2 var(--mono)}
+.reading-view .todo-heading time{display:block;margin-top:9px;color:#6a647b;font-size:12px}
+.reading-view .todo-list{list-style:none;display:grid;gap:0;margin:12px 0;padding:0}
+.reading-view .todo-item{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid #c7c1d0;color:#393247;font-size:14px;line-height:1.45}
+.todo-marker{flex:0 0 18px;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid #8d849e;border-radius:4px;color:#fff;font-size:12px;font-weight:800;line-height:1}
+.todo-item.is-done .todo-marker,.rendered-task.is-done .todo-marker{background:#d64c79;border-color:#c13b68}
+.todo-item.is-done .todo-text{text-decoration:line-through;color:#777087}
+.reading-view .todo-empty{margin:18px 0;padding:14px 0;color:#6a647b;font-size:13px;line-height:1.5}
+.todo-empty span{display:block;margin-top:8px;color:#827a90;font-size:12px}
+.todo-empty code{font-family:var(--mono);font-size:11px;background:#d0ccda;border-radius:3px;padding:2px 4px}
+.reading-view .todo-note{margin-top:auto;padding-top:16px;border-top:1px solid #aaa4b8;color:#514a65;font-size:12px;font-weight:650;line-height:1.5}
+.todo-note span{color:#827a90;font-weight:400}
+.rendered-task{display:flex;align-items:flex-start;gap:8px;list-style:none}
+.rendered-task .todo-marker{margin-top:2px}
+@media(max-width:900px){.reading-view .calendar-layout{grid-template-columns:62px minmax(0,1fr) 232px}.reading-view .calendar-heading{right:232px}}
+@media(max-width:680px){.reading-view .calendar-layout{inset:0;grid-template-columns:56px minmax(0,1fr);grid-template-rows:70vh 30vh}.reading-view .day-list{grid-column:1;grid-row:1 / span 2;height:100vh}.reading-view .day-panel{grid-column:2;grid-row:1;height:70vh;min-height:0}.reading-view .todo-panel{grid-column:2;grid-row:2;height:30vh;padding:48px 14px 14px;border-top:1px solid #aaa4b8;border-left:0}.reading-view .todo-heading{padding-bottom:10px}.reading-view .todo-heading h2{font-size:20px}.reading-view .todo-heading time{display:none}.reading-view .todo-list{margin:4px 0;gap:0}.reading-view .todo-item{padding:7px 0;font-size:13px}.reading-view .todo-note{padding-top:8px}.reading-view .calendar-heading{right:0}}
