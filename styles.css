@@ -52,3 +52,10 @@ button{font:inherit}
   .entry-content{font-size:15px;line-height:1.58}
   .site-footer{min-height:74px;padding:16px;font-size:12px}
 }
+
+.blog-list{display:block}
+.blog-item{border-bottom:1px solid rgba(238,241,255,.35)}
+.entry-title-button{display:block;width:100%;padding:18px 0;border:0;background:transparent;color:#fff;text-align:left;font:900 clamp(25px,4.8vw,39px)/1.2 var(--pixel);letter-spacing:.5px;text-shadow:3px 3px 0 #172057;cursor:pointer}
+.entry-title-button:hover,.entry-title-button:focus-visible{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.blog-item .journal-entry{padding:0 0 24px;border:0}
+@media(max-width:600px){.entry-title-button{font-size:clamp(23px,7vw,32px)}}
