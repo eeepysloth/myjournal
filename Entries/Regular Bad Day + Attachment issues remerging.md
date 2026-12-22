@@ -24,4 +24,4 @@ when did i got so bad, when did i became that big of a loser.
 
 But yeah i dont wanna bother her more with my vents, so i'm gonna write stuff here, i hope she gets everything in her life.. she's a beautiful person as much as i know.. i know that i shouldnt judge on the basis of some texts.. i dont know anything about her.. but still as much as i know. she's da best.
 
-i really feel like a creep right now.. trying to talk to her. I should just be in isolation.
+i really feel like a creep right now.. trying to talk to her. I should just be in isolation. i really dont want to talk to her.. why should i even bother her.. she has enough people to talk to.. who are very interesting and entertaining and kind too.. i dont have any significance to be honest.. i'm just a useless piece of potty.
