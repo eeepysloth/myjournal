@@ -6,4 +6,8 @@ I hope i dont smoke tommorow.
 
 Also i wanna talk about my attachment issues, lately i'm feeling kinda attached to a girl online, she is like the most kind hearted girl ive ever talked to.. she has a very beautiful voice and whenever she speaks it feels like she's smiling while talking... she has a child-like laughter too.. which is very adorable.
 
-I know her since 4-5 months i guess.. i always admired how kindly she talked with the other people in the server and tried to say the things that wont hurt others. And i dont know why i even notice these things, maybe because i want to be a good person too 
+I know her since 4-5 months i guess.. i always admired how kindly she talked with the other people in the server and tried to say the things that wont hurt others. And i dont know why i even notice these things, maybe because i want to be a good person too.. but i know i'm not.. i just act. 
+
+I wanna talk to her a lot, but i cant.. because first i dont have anything to say, second is i'm not at all a interesting person, i just say sad stuff all the time and i dont want to ruin her mood.. i kinda see that she also has her struggles.. sometimes she says some things like that.. but then also she tries to say positive stuff to others, which is so damn ahhh.
+
+And yeah i dont wanna talk to her more, as whenever i start talking to 
