@@ -18,4 +18,10 @@ i donno, ive been thinking about her since the last few days.. which kinda makes
 
 Ive been venting things to her lately.. which is very bad and i dont want to do that.. but she's the only person on discord right now with who i can be comfortable with.. she probably dont even consider me a friend. i'm just a guy who is always sad so people just start pitying me .. she talks to me, she listens to all my random voice notes.. i feel very grateful to her but those messages are just nothing.. i can vent all day and i can say these sad stuff all day.. i dont want her to feel obligated to comfort me or something.
 
-and i know the reason why i get attached to people.. i never got anyone who care about me.. so i just keep searching for people to kinda fill that void in my heart. and whenever i find someone who is just a bit kind towards e
+and i know the reason why i get attached to people.. i never got anyone who care about me.. so i just keep searching for people to kinda fill that void in my heart. and whenever i find someone who is just a bit kind towards me.. i just get attached.. and i almost feel like crying right now thinking how stupid all this stuff is. 
+
+when did i got so bad, when did i became that big of a loser.
+
+But yeah i dont wanna bother her more with my vents, so i'm gonna write stuff here, i hope she gets everything in her life.. she's a beautiful person as much as i know.. i know that i shouldnt judge on the basis of some texts.. i dont know anything about her.. but still as much as i know. she's da best.
+
+i really feel like a creep right now.. trying to talk to her. I should just be in isolation.
