@@ -3,105 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#85819f">
-  <meta name="description" content="Achint's journal — thoughts, progress, and maybe someday a better me.">
+  <meta name="theme-color" content="#171957">
+  <meta name="description" content="Achint's personal journal.">
   <title>Achint’s Journal</title>
-  <link rel="stylesheet" href="styles.css?v=cf14490">
-  <script src="app.js?v=c043a31" defer></script>
+  <link rel="stylesheet" href="styles.css?v=blog-blue">
+  <script src="app.js?v=blog-blue" defer></script>
 </head>
 <body>
-  <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false">☰</button>
-  <aside class="sidebar" id="sidebar">
-    <a class="brand" href="#home"><span>Achint’s</span><span>Journal</span></a>
-    <p class="tagline">Thoughts. Progress.<br>Maybe someday, a better me.</p>
-    <div class="rule"></div>
-    <nav class="main-nav" aria-label="Main navigation">
-      <button class="nav-link active" data-view="home"><span class="icon">⌂</span>Home</button>
-      <button class="nav-link" data-view="archive"><span class="icon">▦</span>Archive</button>
-      <button class="nav-link" data-view="about"><span class="icon">●</span>About</button>
-      <button class="nav-link" data-view="tags"><span class="icon">◇</span>Tags</button>
-    </nav>
-    <div class="rule"></div>
-    <h2 class="side-heading">Tags</h2>
-    <div class="tag-cloud" id="tag-cloud"></div>
-    <div class="sidebar-footer">
-      <a href="https://github.com/eeepysloth/myjournal" aria-label="GitHub repository" title="GitHub">◉</a>
-      <span aria-hidden="true">▶</span>
-      <span aria-hidden="true">◔</span>
-    </div>
-  </aside>
-  <main class="main">
-    <header class="topbar">
-      <button class="search-trigger" id="search-trigger" aria-label="Search journal" title="Search">⌕</button>
+  <div class="site-shell">
+    <header class="site-header">
+      <h1 class="site-title">Achint’s Journal</h1>
+      <nav class="site-nav" aria-label="Main navigation">
+        <button class="active" data-view="home" aria-label="Home">Home</button>
+        <button data-view="blog" aria-label="Blog">Blog</button>
+      </nav>
     </header>
-    <section class="view" id="home-view">
-      <div class="calendar-heading">
-        <div>
-          <p class="eyebrow">A personal journal</p>
-          <h1>Journal</h1>
-        </div>
-        <div class="month-controls" aria-label="Choose month">
-          <button class="month-step" id="month-prev" aria-label="Previous month">‹</button>
-          <label class="month-choice">
-            <span id="month-label"></span>
-            <input type="month" id="month-picker" aria-label="Choose month">
-          </label>
-          <button class="month-step" id="month-next" aria-label="Next month">›</button>
-        </div>
-      </div>
-      <div class="calendar-layout">
-        <nav class="day-list" id="day-list" aria-label="Days in selected month"></nav>
-        <section class="day-panel" aria-live="polite">
-          <header class="day-panel-heading">
-            <div>
-              <p class="eyebrow">Selected day</p>
-              <h2 id="selected-date"></h2>
-            </div>
-            <span id="selected-date-count" class="entry-count"></span>
-          </header>
-          <div id="day-entries"></div>
-          <p class="day-empty" id="day-empty" hidden>No entry for this day yet.</p>
-        </section>
-        <aside class="todo-panel" aria-label="To-do list for selected date">
-          <header class="todo-heading">
-            <p class="eyebrow">For this day</p>
-            <h2>To-do</h2>
-            <time id="todo-date"></time>
-          </header>
-          <ul class="todo-list" id="todo-list"></ul>
-          <p class="todo-empty" id="todo-empty" hidden>No tasks for this day.<span>Add tasks in Obsidian under <code>## To-do</code>.</span></p>
-          <p class="todo-note">Edit tasks in Obsidian<br><span>This website is read-only</span></p>
-        </aside>
-      </div>
-    </section>
-    <section class="view secondary-view" id="archive-view" hidden>
-      <p class="eyebrow">The years so far</p><h1>Archive</h1>
-      <p class="muted">A quiet timeline of days, thoughts, and small beginnings.</p>
-      <div class="entries" id="archive-entries"></div>
-    </section>
-    <section class="view secondary-view" id="about-view" hidden>
-      <p class="eyebrow">A little context</p><h1>About this journal</h1>
-      <article class="about-card"><p>This is a personal space for thoughts, progress, and the ordinary things worth remembering.</p><p>New entries will appear here as they’re published.</p></article>
-    </section>
-    <section class="view secondary-view" id="tags-view" hidden>
-      <p class="eyebrow">Browse by topic</p><h1>Tags</h1>
-      <div class="large-tags" id="large-tags"></div>
-      <div class="entries" id="tag-entries"></div>
-    </section>
-    <footer class="site-footer">Made slowly, one day at a time <span>✦</span></footer>
-  </main>
-  <dialog class="search-dialog" id="search-dialog">
-    <form method="dialog"><button class="close-search" aria-label="Close search">×</button></form>
-    <label for="search-input">Search the journal</label>
-    <input id="search-input" type="search" placeholder="Try a title or tag…" autocomplete="off">
-    <p>Press Enter to filter entries. Escape to close.</p>
-  </dialog>
-  <dialog class="entry-dialog" id="entry-dialog" aria-labelledby="entry-title">
-    <form method="dialog"><button class="close-entry" aria-label="Close entry">×</button></form>
-    <div class="entry-meta"><span class="calendar" aria-hidden="true">▦</span><time id="entry-date"></time></div>
-    <h2 id="entry-title"></h2>
-    <div class="entry-detail-tags" id="entry-detail-tags"></div>
-    <article class="entry-content" id="entry-content"></article>
-  </dialog>
+    <main class="site-main">
+      <section class="view home-view" id="home-view" aria-label="Latest journal entry">
+        <div id="home-entry"></div>
+      </section>
+      <section class="view blog-view" id="blog-view" aria-label="Journal entries" hidden>
+        <div class="blog-list" id="blog-entries"></div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>Written in Obsidian · Published with GitHub Pages</span>
+    </footer>
+  </div>
 </body>
 </html>
