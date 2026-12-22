@@ -16,4 +16,6 @@ and i dont wanna do that to her, she's just too kind and loving and she should n
 
 i donno, ive been thinking about her since the last few days.. which kinda makes me a creep and i hate that.. i'm also getting the thought that maybe i should irritate her more and just get blocked.. as i just dont deserve people in my life. I'm too big of a loser.
 
-Ive been
+Ive been venting things to her lately.. which is very bad and i dont want to do that.. but she's the only person on discord right now with who i can be comfortable with.. she probably dont even consider me a friend. i'm just a guy who is always sad so people just start pitying me .. she talks to me, she listens to all my random voice notes.. i feel very grateful to her but those messages are just nothing.. i can vent all day and i can say these sad stuff all day.. i dont want her to feel obligated to comfort me or something.
+
+and i know the reason why i get attached to people.. i never got anyone who care about me.. so i just keep searching for people to kinda fill that void in my heart. and whenever i find someone who is just a bit kind towards e
