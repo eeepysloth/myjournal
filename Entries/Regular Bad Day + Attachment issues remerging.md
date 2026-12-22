@@ -10,4 +10,10 @@ I know her since 4-5 months i guess.. i always admired how kindly she talked wit
 
 I wanna talk to her a lot, but i cant.. because first i dont have anything to say, second is i'm not at all a interesting person, i just say sad stuff all the time and i dont want to ruin her mood.. i kinda see that she also has her struggles.. sometimes she says some things like that.. but then also she tries to say positive stuff to others, which is so damn ahhh.
 
-And yeah i dont wanna talk to her more, as whenever i start talking to 
+And yeah i dont wanna talk to her more, as whenever i start talking to any person a lot. i just start feeling attached to them.. i dont know why this happens (i kinda do actually). 
+and then i just start annoying them... i keep saying random stuff.. i irritate them to a point that they just stop talking to me.. i just mess their mental health.
+and i dont wanna do that to her, she's just too kind and loving and she should not experience anything bad in her life. She deserves all the good things.
+
+i donno, ive been thinking about her since the last few days.. which kinda makes me a creep and i hate that.. i'm also getting the thought that maybe i should irritate her more and just get blocked.. as i just dont deserve people in my life. I'm too big of a loser.
+
+Ive been
